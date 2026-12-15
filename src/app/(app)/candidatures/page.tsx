@@ -1,12 +1,10 @@
-import { CandidaturesPage } from "@/features/candidatures";
+import AppShell from "@/features/candidatures/components/AppShell";
+import CandidaturesView from "@/features/candidatures/components/CandidaturesView";
 
-export default function Page() {
+export default function CandidaturesPage() {
   return (
-    <main className="mx-auto w-full max-w-5xl px-6 py-10">
-      <h1 className="mb-6 text-2xl font-bold text-slate-900">
-        Mes candidatures
-      </h1>
-      <CandidaturesPage />
-    </main>
+    <AppShell>
+      <CandidaturesView />
+    </AppShell>
   );
 }

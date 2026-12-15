@@ -1,6 +1,6 @@
 "use client";
 
-import { CandidatureCard } from "../components/CandidatureCard";
+import { CandidatureCard } from "../components/CandidaturesCard";
 import { useCandidatures } from "../hooks/use-candidatures";
 
 export function CandidaturesPage() {
